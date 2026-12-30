@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "rp2350b-board")(type "KiCad")(uri "${KIPRJMOD}/lib/rp2350b-board.pretty")(options "")(descr "rp2350b-board footprints"))
+)
